@@ -9,9 +9,8 @@ int main() {
 	cout << "Input size of array: ";
 	cin >> size;
 
-
-
 	array_pointer = new int[size];
+	int* copy = array_pointer;
 
 
 	if (array_pointer != nullptr) {
@@ -20,9 +19,13 @@ int main() {
 			*array_pointer = i * i;
 			array_pointer++;
 
-
 		}
 	}
+
+	cout << array_pointer - copy << endl; 
+
+
+
 
 	cout << "Array: \n";
 
