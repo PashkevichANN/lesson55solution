@@ -10,6 +10,7 @@ int main() {
 	cin >> size;
 
 	array_pointer = new int[size];
+
 	int* copy = array_pointer;
 
 
